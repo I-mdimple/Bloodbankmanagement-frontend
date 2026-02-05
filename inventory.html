@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blood Inventory</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>Blood Bank Management</h2>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="donors.html">Donors</a>
+    <a href="inventory.html">Inventory</a>
+    <a href="requests.html">Requests</a>
+    <a href="index.html">Logout</a>
+  </div>
+
+  <!-- Page Content -->
+  <div class="page-container">
+
+    <h2>Blood Inventory</h2>
+
+    <div class="card">
+      <table>
+        <thead>
+          <tr>
+            <th>Blood Group</th>
+            <th>Available Units</th>
+            <th>Expiry Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>A+</td>
+            <td>20</td>
+            <td>20-02-2026</td>
+            <td><span class="status available">Available</span></td>
+          </tr>
+          <tr>
+            <td>O+</td>
+            <td>5</td>
+            <td>15-02-2026</td>
+            <td><span class="status low">Low Stock</span></td>
+          </tr>
+          <tr>
+            <td>B+</td>
+            <td>12</td>
+            <td>22-02-2026</td>
+            <td><span class="status available">Available</span></td>
+          </tr>
+          <tr>
+            <td>AB-</td>
+            <td>2</td>
+            <td>10-02-2026</td>
+            <td><span class="status low">Low Stock</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+</body>
+</html>
